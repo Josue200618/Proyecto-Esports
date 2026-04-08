@@ -1,0 +1,16 @@
+# Entornos virtuales (MUY IMPORTANTE)
+.venv/
+venv/
+env/
+.uv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Configuración personal y seguridad
+.env
+
+# IDEs
+.vscode/
+.idea/
